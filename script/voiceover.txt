@@ -1,0 +1,15 @@
+Your house key is a tiny ruler. Here's what it's measuring.
+
+Inside the lock sits a cylinder called the plug. Turn the plug, and the door opens.
+
+But five stacks of pins hold it in place, each one pushed down by a spring.
+
+Every stack is split in two. The top pins reach across the gap between the plug and the housing. That gap is the shear line. As long as one pin crosses it, the plug can't turn.
+
+Slide the key in, and each cut lifts its stack to a different height.
+
+The right key puts every split exactly on the shear line. Nothing blocks the gap, so the plug turns.
+
+Cut one notch half a millimeter off, and a pin stays across the line. The lock won't budge.
+
+Five pins, seven heights each. That's 16,807 possible keys, made from a few springs and some brass.

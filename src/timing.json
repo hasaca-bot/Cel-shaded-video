@@ -1,0 +1,232 @@
+{
+  "source": "estimate",
+  "audio": null,
+  "duration": 63.22,
+  "phrases": [
+    {
+      "id": "hook1",
+      "scene": 1,
+      "text": "Your house key is a tiny ruler.",
+      "hl": [
+        "ruler."
+      ],
+      "start": 0.35,
+      "end": 2.73
+    },
+    {
+      "id": "hook2",
+      "scene": 1,
+      "text": "Here's what it's measuring.",
+      "hl": [],
+      "start": 3.11,
+      "end": 4.47
+    },
+    {
+      "id": "plug1",
+      "scene": 2,
+      "text": "Inside the lock sits a cylinder",
+      "hl": [],
+      "start": 5.22,
+      "end": 7.26
+    },
+    {
+      "id": "plug2",
+      "scene": 2,
+      "text": "called the plug.",
+      "hl": [
+        "plug."
+      ],
+      "start": 7.4,
+      "end": 8.42
+    },
+    {
+      "id": "plug3",
+      "scene": 2,
+      "text": "Turn the plug, and the door opens.",
+      "hl": [],
+      "start": 8.8,
+      "end": 11.3
+    },
+    {
+      "id": "pins1",
+      "scene": 3,
+      "text": "But five stacks of pins hold it in place,",
+      "hl": [
+        "pins"
+      ],
+      "start": 12.05,
+      "end": 15.23
+    },
+    {
+      "id": "pins2",
+      "scene": 3,
+      "text": "each one pushed down by a spring.",
+      "hl": [
+        "spring."
+      ],
+      "start": 15.37,
+      "end": 17.75
+    },
+    {
+      "id": "split1",
+      "scene": 4,
+      "text": "Every stack is split in two.",
+      "hl": [
+        "two."
+      ],
+      "start": 18.5,
+      "end": 20.54
+    },
+    {
+      "id": "split2",
+      "scene": 4,
+      "text": "The top pins reach across the gap",
+      "hl": [],
+      "start": 20.92,
+      "end": 23.3
+    },
+    {
+      "id": "split3",
+      "scene": 4,
+      "text": "between the plug and the housing.",
+      "hl": [],
+      "start": 23.44,
+      "end": 25.48
+    },
+    {
+      "id": "shear1",
+      "scene": 4,
+      "text": "That gap is the shear line.",
+      "hl": [
+        "shear",
+        "line."
+      ],
+      "start": 25.86,
+      "end": 27.9
+    },
+    {
+      "id": "shear2",
+      "scene": 4,
+      "text": "As long as one pin crosses it,",
+      "hl": [],
+      "start": 28.28,
+      "end": 30.78
+    },
+    {
+      "id": "shear3",
+      "scene": 4,
+      "text": "the plug can't turn.",
+      "hl": [
+        "can't"
+      ],
+      "start": 30.92,
+      "end": 32.28
+    },
+    {
+      "id": "key1",
+      "scene": 5,
+      "text": "Slide the key in,",
+      "hl": [],
+      "start": 33.03,
+      "end": 34.51
+    },
+    {
+      "id": "key2",
+      "scene": 5,
+      "text": "and each cut lifts its stack to a different height.",
+      "hl": [
+        "different",
+        "height."
+      ],
+      "start": 34.65,
+      "end": 38.05
+    },
+    {
+      "id": "right1",
+      "scene": 6,
+      "text": "The right key puts every split",
+      "hl": [
+        "right"
+      ],
+      "start": 38.8,
+      "end": 40.84
+    },
+    {
+      "id": "right2",
+      "scene": 6,
+      "text": "exactly on the shear line.",
+      "hl": [
+        "exactly"
+      ],
+      "start": 40.98,
+      "end": 42.68
+    },
+    {
+      "id": "right3",
+      "scene": 6,
+      "text": "Nothing blocks the gap, so the plug turns.",
+      "hl": [
+        "turns."
+      ],
+      "start": 43.06,
+      "end": 45.9
+    },
+    {
+      "id": "wrong1",
+      "scene": 7,
+      "text": "Cut one notch half a millimeter off,",
+      "hl": [
+        "half",
+        "a",
+        "millimeter"
+      ],
+      "start": 46.65,
+      "end": 49.15
+    },
+    {
+      "id": "wrong2",
+      "scene": 7,
+      "text": "and a pin stays across the line.",
+      "hl": [],
+      "start": 49.29,
+      "end": 51.67
+    },
+    {
+      "id": "wrong3",
+      "scene": 7,
+      "text": "The lock won't budge.",
+      "hl": [
+        "won't",
+        "budge."
+      ],
+      "start": 52.05,
+      "end": 53.41
+    },
+    {
+      "id": "math1",
+      "scene": 8,
+      "text": "Five pins, seven heights each.",
+      "hl": [],
+      "start": 54.16,
+      "end": 55.98
+    },
+    {
+      "id": "math2",
+      "scene": 8,
+      "text": "That's 16,807 possible keys,",
+      "hl": [
+        "16,807"
+      ],
+      "start": 56.36,
+      "end": 57.96
+    },
+    {
+      "id": "math3",
+      "scene": 8,
+      "text": "made from a few springs and some brass.",
+      "hl": [],
+      "start": 58.1,
+      "end": 60.82
+    }
+  ]
+}
