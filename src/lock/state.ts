@@ -214,7 +214,7 @@ const plugAngleAt = (t: number) => {
   // S2: free turn (no pins yet)
   const p3 = P("plug3");
   a += turn * easeInOut(ramp(t, p3.start + 0.3, p3.start + 1.3));
-  a -= turn * easeInOut(ramp(t, p3.end + 0.15, p3.end + 0.9));
+  a -= turn * easeInOut(ramp(t, p3.end + 0.1, p3.end + 0.75));
   // S4: blocked attempts
   a += jiggle(t, P("shear3").start - 0.05);
   a += jiggle(t, P("shear3").start + 0.75);

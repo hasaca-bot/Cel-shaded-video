@@ -39,6 +39,13 @@ The narration lives in `script/voiceover.txt`, split into caption phrases in
 
    This aligns the script to the transcript, sets the audio track and
    resizes the video to fit.
+3. Optionally, `node scripts/pace-voiceover.mjs in.mp3 words.json out.mp3 out-words.json`
+   first inserts short pauses between scenes, so the animation for each beat
+   has time to land. Pause lengths are set in `PAUSE_AFTER`.
+
+The current cut uses ElevenLabs `eleven_v4` (voice "David"). The raw take is in
+`public/voiceover.mp3`, the paced version in `public/voiceover-paced.mp3`, and
+the Scribe word timestamps in `script/voiceover/`.
 
 ## Commands
 

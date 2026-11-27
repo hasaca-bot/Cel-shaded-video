@@ -41,7 +41,8 @@ export const CelPipeline: React.FC<{ camera: CameraState; lineWidth: number }> =
     const w = res.x;
     const h = res.y;
     const color = new THREE.WebGLRenderTarget(w, h, {
-      samples: 4,
+      // at 2x supersampling the downscale already antialiases; MSAA would only cost time
+      samples: viewport.dpr > 1 ? 0 : 4,
       stencilBuffer: true,
       depthBuffer: true,
     });
